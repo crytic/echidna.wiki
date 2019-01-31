@@ -7,10 +7,10 @@ The second part is a set of exercises to solve.
 
 **Table of contents:**
 - [Requirements](#requirements)
-- [How to test a property](TESTING_A_PROPERTY.md)
-- [Exercise 1](EXERCISE_1.md)
-- [Exercise 2](EXERCISE_2.md)
-- [Exercise 3](EXERCISE_3.md)
+- [How to test a property](https://github.com/trailofbits/echidna/wiki/Tutorial:-How-to-test-a-property)
+- [Exercise 1](https://github.com/trailofbits/echidna/wiki/Tutorial%3A-Exercise-1)
+- [Exercise 2](https://github.com/trailofbits/echidna/wiki/Tutorial%3A-Exercise-2)
+- [Exercise 3](https://github.com/trailofbits/echidna/wiki/Tutorial%3A-Exercise-3)
 
 Join the team on Slack at: https://empireslacking.herokuapp.com/ #ethereum
 
