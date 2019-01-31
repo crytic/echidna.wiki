@@ -1,5 +1,5 @@
 # How to use Echidna
-  - Tutorial
+  - [Tutorial](https://github.com/trailofbits/echidna/wiki/Tutorial)
   - Advanced: How to use Echidna with multiple contracts [TODO]
   - Advanced: How to write efficient properties [TODO]
   - Configuration [TODO]
