@@ -1,7 +1,7 @@
 
 
 | Parameter     | Type    | Default       | Description  |
-| ------------- |:-------:|:------------:|:-------------|
+| ------------- |:-------:|:------------:|:----------------------------------------------------------------------|
 | `testLimit`   | Int     | `10000`       | Number of sequences of transactions to generate during testing.    |
 | `seqLen`      | Int     | `10`          | Number of transactions to generate during testing. |
 | `shrinkLimit` | Int     | `5000`        | Number of tries to attempt to shrink a failing sequence of transactions. 
