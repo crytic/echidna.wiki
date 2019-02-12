@@ -1,8 +1,8 @@
 # How to use Echidna
-  - [Tutorial](https://github.com/trailofbits/echidna/wiki/Tutorial)
+  - [Tutorial](Tutorial)
   - Advanced: How to use Echidna with multiple contracts [TODO]
   - Advanced: How to write efficient properties [TODO]
-  - Configuration [TODO]
+  - [Configuration](Config)
 
 # Bounties
 We're happy to offer bounties for contributions to Echidna! Please review [Gitcoin](https://gitcoin.co/profile/trailofbits) for a list of available bounties.
