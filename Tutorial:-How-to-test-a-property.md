@@ -68,8 +68,8 @@ Echidna needs a constructor without argument.
 If your contract needs a specific initialization, you need to do it in the constructor.
 
 There are two specific addresses in Echidna:
-* `0x00a329c0648769a73afac7f9381e08fb43dbea72` which calls the constructor.
-* `0x00a329c0648769a73afac7f9381e08fb43dbea70` which calls the other functions.
+* `0x00a329C0648769a73afAC7F9381e08fb43DBEA70` which calls the constructor.
+* `0x00a329c0648769A73afAc7F9381E08FB43dBEA72` which calls the other functions.
 
 We do not need any particular initialization in our current example, as a result our constructor is empty.
       
