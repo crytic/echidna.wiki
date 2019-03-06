@@ -29,8 +29,8 @@ We will test the following contract *[exercises/token.sol](https://github.com/tr
   contract Pausable is Ownership{
      bool is_paused;
      modifier ifNotPaused(){
-                require(!is_paused);
-               _;
+          require(!is_paused);
+          _;
       }
        
       function paused() isOwner public{
