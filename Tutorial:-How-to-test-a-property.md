@@ -101,12 +101,14 @@ The following summarizes the run of echidna on our example:
           
 ```bash
 $ echidna-test testtoken.sol TestToken
-    ...
-      ✗ "echidna_balance_under_1000" failed after 29 tests and 1 shrink.
-            
-         │ Call sequence: airdrop();
-         │ backdoor();
-           ✗ 1 failed.
+...
+
+echidna_balance_under_1000: failed!💥  
+  Call sequence, shrinking (1205/5000):
+    airdrop()
+    backdoor()
+
+...
 ```
    
  Echidna found that the property is violated if `backdoor` is called.
