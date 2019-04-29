@@ -7,7 +7,7 @@
 
 * `seqLen` 
   * Type: Int
-  * Default: `10`
+  * Default: `100`
   * Description: Number of transactions to generate during testing.
 
 * `shrinkLimit` 
@@ -49,3 +49,21 @@
   * Type: Bool
   * Default: `False`
   * Description: Hide `solc` stderr output and additional information during the testing.
+
+* `dashboard`
+  * Type: Bool
+  * Default: `True`
+  * Description: Show the ncurses dashboard with real-time information on the properties to test during the fuzzing campaign.
+
+* `style`
+  * Type: String
+  * Default: `"text"`
+  * Description: Select an UI to show the results of each test. 
+      * "text": simple textual interface.
+      * "json": JSON output.
+      * "none": no output
+
+* `initialBalance`
+  * Type: Int
+  * Default: `0xffffffff`
+  * Description: Initial Ether balance of `deployer` and each of the `sender` accounts.
