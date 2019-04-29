@@ -8,7 +8,7 @@
 
 Join the team on Slack at: https://empireslacking.herokuapp.com/ #ethereum
 
-All the paths given in this page are relative to `/home/ethsec/workshops/Automated Smart Contracts Audit - TruffleCon 2018/echidna` in [eth-security-toolbox](https://github.com/trailofbits/eth-security-toolbox`).
+All the paths given in this page are relative to `/home/ethsec/workshops/Automated Smart Contracts Audit - TruffleCon 2018/echidna` in [eth-security-toolbox](https://github.com/trailofbits/eth-security-toolbox).
  
 ## Targeted contract
   
