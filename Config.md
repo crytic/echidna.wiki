@@ -59,9 +59,9 @@
   * Type: String
   * Default: `"text"`
   * Description: Select an UI to show the results of each test. 
-      * "text": simple textual interface.
-      * "json": JSON output.
-      * "none": no output
+      * `"text"`: simple textual interface.
+      * `"json"`: JSON output.
+      * `"none"`: no output.
 
 * `initialBalance`
   * Type: Int
