@@ -63,7 +63,7 @@ contract Master {
 ```
 
 It is interesting to note that the `get` functions need some input. We need to temporarily store that input somewhere, before actually testing the property. We used `set_input_a1` and `set_input_a2` to allow echidna to store the inputs before calling `get` in each contract.
-Running Echidna in this contracts produce the expected results:
+Running Echidna in these contracts (in a single file) produce the expected results:
 
 ```
 $ echidna-test multiple.sol Master
