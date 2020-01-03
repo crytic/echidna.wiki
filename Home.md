@@ -1,7 +1,8 @@
 # How to use Echidna
   - [Tutorial](Tutorial)
-  - Advanced: How to use Echidna with multiple contracts [TODO]
+  - Advanced: [How to write a proxy contract to use Echidna with multiple contracts](How-to-use-Echidna-with-multiple-contracts)
   - Advanced: How to write efficient properties [TODO]
+  
   - [Configuration](Config)
 
 # Bounties
