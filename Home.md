@@ -1,5 +1,6 @@
 # How to use Echidna
   - [Introduction on how to write properties for Echidna](Tutorial)
+  - [Testing Truffle projects with Echidna](Testing-Truffle-projects-with-Echidna)
   - [Assertion checking with Echidna](Assertion-checking-with-Echidna)
   - Advanced: [How to write a proxy contract to use Echidna with multiple contracts](How-to-use-Echidna-with-multiple-contracts)
   - Advanced: How to write efficient properties [TODO]
