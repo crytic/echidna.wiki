@@ -1,6 +1,6 @@
-Before starting, **an important note**: this tutorial require to use code that was not merged yet from [this PR](https://github.com/crytic/echidna/pull/333).
+Before starting, **an important note**: this tutorial requires to use code that was not merged yet from [this PR](https://github.com/crytic/echidna/pull/333).
 
-In this tutorial, we are going to show how to use Etheno and Echidna to test the contract from the [TruffleCoin example](https://github.com/truffleuniversity/truffle-coin) (also called MetaCoin). To start, let's install the TruffleCoin from the corresponding Truffle University repository:
+In this tutorial, we are going to show how to use Etheno and Echidna to test the contract from the [TruffleCoin example](https://github.com/truffleuniversity/truffle-coin) (also called MetaCoin). We will start installing the TruffleCoin project from the corresponding Truffle University repository:
 
 ```bash
 $ git clone https://github.com/truffleuniversity/TruffleCoin
