@@ -1,5 +1,3 @@
-Before starting, **an important note**: this tutorial requires to use code that was not merged yet from [this PR](https://github.com/crytic/echidna/pull/333).
-
 In this tutorial, we are going to show how to use Etheno and Echidna to test the contract from the [TruffleCoin example](https://github.com/truffleuniversity/truffle-coin) (also called MetaCoin). We will start installing the TruffleCoin project from the corresponding Truffle University repository:
 
 ```bash
@@ -53,7 +51,7 @@ Compiling your contracts...
 However, if you try to test directly this contract with Echidna, it will fail:
 
 ```
-$ echidna-test . TEST
+$ echidna-test . --contract TEST
 ...
 Analyzing contract: /home/g/Code/echidna-etheno/truffle-coin/contracts/TEST.sol:TEST
 echidna-test: VM attempted an illegal operation: BadJumpDestination
@@ -110,7 +108,7 @@ initialize: ./export.json
 We named this file as `config.yaml`. Finally, we can use Echidna to run `TEST` and find a counter-example for the `echidna_convert` property:
 
 ```
-$ echidna-test . TEST --config config.yaml 
+$ echidna-test . --contract TEST --config config.yaml 
 ...
 Analyzing contract: truffle-coin/contracts/TEST.sol:TEST
 echidna_convert: failed!💥  
