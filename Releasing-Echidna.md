@@ -1,6 +1,6 @@
 ### To release Echidna
 
-1. **Merge a PR bumping the version number** in `package.yaml` and update the CHANGELOG.md with the version being released. Conventional commit message is "Echidna x.y.z.w".
+1. **Merge a PR bumping the version number** in `package.yaml`, updating the README to point to the latest release and update the CHANGELOG.md with the version being released. Conventional commit message is "Echidna x.y.z.w".
 
 2. Based on external contribution activity in this last release, send Amelia external contributors, emails, and links to their PRs/contributions, indicating their size (small, medium, large).
 3. **Check you are tagging _master_ branch** 
