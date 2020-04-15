@@ -9,8 +9,8 @@
     - `stack build` #build from this copy 
     - `stack exec echidna-test -- --version` _should_ show expected version
 4. Tag that commit with the version number, and push tags. 
-    - `git tag -a 0.1.x.y -m "Echidna 0.1.x.y"`
-    - `git push origin 0.1.x.y` or `git push origin --tags`
+    - `git tag -a v1.x.y.z -m "Echidna 1.x.y.z"`
+    - `git push origin v1.x.y.z` or `git push origin --tags`
 5. Make a draft release in Github releases page https://github.com/crytic/echidna/releases. Select the right tag. The txt must be heavily based on the latest part of the Changelog at this point: https://raw.githubusercontent.com/crytic/echidna/master/CHANGELOG.md 
 6. Make the distribution file.
     - Make a fresh clone of the repository `git clone git@github.com:crytic/echidna.git`
