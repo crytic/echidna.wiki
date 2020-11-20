@@ -1,17 +1,9 @@
 # How to use Echidna
-  - [Introduction on how to write properties for Echidna](Tutorial)
-  - [Testing Truffle projects with Echidna](Testing-Truffle-projects-with-Echidna)
-  - [Assertion checking with Echidna](Assertion-checking-with-Echidna)
-  - Advanced: [How to write a proxy contract to use Echidna with multiple contracts](How-to-use-Echidna-with-multiple-contracts)
-  - Advanced: How to write efficient properties [TODO]
-  
-  - [Configuration](Config)
+
+Our [Builiding Secure Smart Contracts](https://github.com/crytic/building-secure-contracts) repository contains a crash course on Echidna, including examples, lessons and exercises. You should [start here](https://github.com/crytic/building-secure-contracts/tree/master/program-analysis/echidna#echidna-tutorial).
+
+Other than that, this wiki keeps the list of options [the list of configuration options for Echidna](Config).
 
 # Bounties
-We're happy to offer bounties for contributions to Echidna! Please review [Gitcoin](https://gitcoin.co/profile/trailofbits) for a list of available bounties.
 
-Upon any new release, Trail of Bits may consider sending a bounty payment to any PR that was not covered by Gitcoin. In these cases, we will send an automated payment to the email in your `git log` via PayPal.
-
-
-# Troubleshooting
-[TODO]
+We're happy to offer bounties for contributions to Echidna! Upon any new release, Trail of Bits may consider sending a bounty payment to any non-trivial PR. If you are interested about it, please feel free to ask us in our #ethereum slack channel in [Empire Hacking](https://empireslacking.herokuapp.com/). 
