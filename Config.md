@@ -2,7 +2,7 @@
 
 * `testLimit`
   * Type: Int
-  * Default: `10000`
+  * Default: `50000`
   * Description: Number of sequences of transactions to generate during testing.  
 
 * `seqLen` 
@@ -40,10 +40,40 @@
   * Default: `"echidna_"`
   * Description: Prefix of the function names used as properties in the contract to test. 
 
+* `propMaxGas`
+  * Type: Int 
+  * Default: `12500000` (current max gas per block)
+  * Description: Maximum amount of gas to consume when running function properties.
+
+* `testMaxGas`
+  * Type: Int 
+  * Default: `12500000` (current max gas per block)
+  * Description: Maximum amount of gas to consume when running random transactions.
+
+* `maxGasprice`
+  * Type: Int 
+  * Default: `0` 
+  * Description: Maximum amount of gas price to randomly use in transactions. Do not change it unless you absolutely need it.
+
+* `maxTimeDelay`
+  * Type: Int 
+  * Default: `604800`  (one week) 
+  * Description: Maximum amount of seconds of delay between transactions.
+
+* `maxBlockDelay`
+  * Type: Int 
+  * Default: `60480`   
+  * Description: Maximum amount of block numbers between transactions.
+ 
 * `solcArgs`
-  * Type: String 
-  * Default: `""`
+  * Type: [String] 
+  * Default: `[]`
   * Description: Additional arguments to use in `solc` for the compilation of the contract to test. 
+
+* `cryticArgs`
+  * Type: [String] 
+  * Default: `[]`
+  * Description: Additional arguments to use in `crytic-compile` for the compilation of the contract to test. 
 
 * `quiet`
   * Type: Bool
