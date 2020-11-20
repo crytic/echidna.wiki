@@ -20,6 +20,16 @@
   * Default: `"0x00a329c0648769a73afac7f9381e08fb43dbea72"`
   * Description: Address to deploy the contract to test.
 
+* `coverage`
+  * Type:  Bool
+  * Default: `false`
+  * Description: Enable the use of coverage-guided fuzzing and corpus collection.
+
+* `corpusDir`
+  * Type:  String
+  * Default: `null`
+  * Description: Directory to save the corpus collected (requires coverage enabled).
+
 * `deployer`
   * Type:  Address
   * Default: `"0x00a329c0648769a73afac7f9381e08fb43dbea70"`
