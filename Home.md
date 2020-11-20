@@ -1,8 +1,6 @@
 # How to use Echidna
 
-Our [Builiding Secure Smart Contracts](https://github.com/crytic/building-secure-contracts) repository contains a crash course on Echidna, including examples, lessons and exercises. You should [start here](https://github.com/crytic/building-secure-contracts/tree/master/program-analysis/echidna#echidna-tutorial).
-
-Other than that, this wiki keeps the list of options [the list of configuration options for Echidna](Config).
+Our [Builiding Secure Smart Contracts](https://github.com/crytic/building-secure-contracts) repository contains a crash course on Echidna, including examples, lessons and exercises. You should [start here](https://github.com/crytic/building-secure-contracts/tree/master/program-analysis/echidna#echidna-tutorial). Other than that, this wiki keeps the list of options [the list of configuration options for Echidna](Config).
 
 # Bounties
 
