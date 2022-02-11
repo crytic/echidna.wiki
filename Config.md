@@ -22,7 +22,7 @@
 
 * `coverage`
   * Type:  Bool
-  * Default: `false`
+  * Default: `true`
   * Description: Enable the use of coverage-guided fuzzing and corpus collection.
 
 * `corpusDir`
@@ -32,12 +32,12 @@
 
 * `deployer`
   * Type:  Address
-  * Default: `"0x00a329c0648769a73afac7f9381e08fb43dbea70"`
+  * Default: `"0x30000"`
   * Description: Address of the deployer of the contract to test.
 
 * `sender`
   * Type: [Address]
-  * Default: `["0x00a329c0648769a73afac7f9381e08fb43dbea70"]`
+  * Default: `["0x10000", "0x20000", "0x30000"]`
   * Description: List of addresses to (randomly) use during for the transactions sent during testing.
 
 * `psender`
@@ -95,7 +95,7 @@
   * Default: `True`
   * Description: Show the ncurses dashboard with real-time information on the properties to test during the fuzzing campaign.
 
-* `style`
+* `format`
   * Type: String
   * Default: `"text"`
   * Description: Select an UI to show the results of each test. 
@@ -103,7 +103,17 @@
       * `"json"`: JSON output.
       * `"none"`: no output.
 
-* `initialBalance`
+* `balanceContract`
+  * Type: Int
+  * Default: `0`
+  * Description: Initial Ether balance of `contractAddr`.
+
+* `balanceAddr`
   * Type: Int
   * Default: `0xffffffff`
   * Description: Initial Ether balance of `deployer` and each of the `sender` accounts.
+
+* `maxValue`
+  * Type: Int
+  * Default: `100000000000000000000` (100 ETH)
+  * Description: Max amount of value in each randomly generated transaction.
