@@ -117,3 +117,8 @@
   * Type: Int
   * Default: `100000000000000000000` (100 ETH)
   * Description: Max amount of value in each randomly generated transaction.
+
+* `testDestruction`
+  * Type: Bool
+  * Default: `False`
+  * Description: Add a special test that fails if a contract is self-destructed.
