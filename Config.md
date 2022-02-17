@@ -42,7 +42,7 @@
 
 * `psender`
   * Type: Address
-  * Default: `"0x00a329c0648769a73afac7f9381e08fb43dbea70"`
+  * Default: `"0x10000"`
   * Description: Address of the sender of the property to test.
 
 * `prefix`
