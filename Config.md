@@ -1,5 +1,15 @@
 ## Parameters in the configuration file
 
+* `testMode`
+  * Type: String
+  * Default: `"property"`
+  * Description: The test mode to run. It should be one of the following items:
+    - `"property"`: Run user-defined property tests.
+    - `"assertion"`: Detect assertion failures (previously `checkAsserts`).
+    - `"optimization"`: Find the maximum value for a function.
+    - `"overflow"`: Detect integer overflows (only available in Solidity 0.8.0 or greater).
+    - `"exploration"`: Run contract code without executing any tests.
+
 * `testLimit`
   * Type: Int
   * Default: `50000`
