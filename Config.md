@@ -45,6 +45,16 @@
   * Default: `"0x30000"`
   * Description: Address of the deployer of the contract to test.
 
+* `deployContracts`
+  * Type: [⁠[⁠Address, String⁠]⁠]
+  * Default: `[]`
+  * Description: Addresses and contract names to deploy using the available source code. The deployer address is the same as the contract to test. Echidna will error if the deployment fails.
+
+* `deployContracts`
+  * Type: [⁠[⁠Address, String⁠]⁠]
+  * Default: `[]`
+  * Description: Addresses and bytecodes to deploy. The deployer address is the same as the contract to test. Echidna will error if the deployment fails.
+
 * `sender`
   * Type: [Address]
   * Default: `["0x10000", "0x20000", "0x30000"]`
