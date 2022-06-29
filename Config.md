@@ -30,6 +30,7 @@
   * Default: `"0x00a329c0648769a73afac7f9381e08fb43dbea72"`
   * Description: Address to deploy the contract to test.
 
+
 * `coverage`
   * Type:  Bool
   * Default: `true`
@@ -142,3 +143,8 @@
   * Type: Bool
   * Default: `False`
   * Description: Add a special test that fails if a contract is self-destructed.
+
+* `stopOnFail`
+  * Type: Bool
+  * Default: `False`
+  * Description: Stops the fuzzing campaign when the first test fails.
