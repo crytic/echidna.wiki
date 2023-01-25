@@ -51,7 +51,7 @@
   * Default: `[]`
   * Description: Addresses and contract names to deploy using the available source code. The deployer address is the same as the contract to test. Echidna will error if the deployment fails.
 
-* `deployContracts`
+* `deployBytecodes`
   * Type: [⁠[⁠Address, String⁠]⁠]
   * Default: `[]`
   * Description: Addresses and bytecodes to deploy. The deployer address is the same as the contract to test. Echidna will error if the deployment fails.
