@@ -148,3 +148,13 @@
   * Type: Bool
   * Default: `False`
   * Description: Stops the fuzzing campaign when the first test fails.
+
+* `allContracts`
+  * Type: Bool
+  * Default: `False`
+  * Description: Makes Echidna fuzz the provided test contracts and any other deployed contract whose ABI is known at runtime.
+
+* `allowFFI`
+  * Type: Bool
+  * Default: `False`
+  * Description: Allows the use of the HEVM `ffi` cheatcode.
