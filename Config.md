@@ -111,15 +111,10 @@
   * Default: `False`
   * Description: Hide `solc` stderr output and additional information during the testing.
 
-* `dashboard`
-  * Type: Bool
-  * Default: `True`
-  * Description: Show the ncurses dashboard with real-time information on the properties to test during the fuzzing campaign.
-
 * `format`
   * Type: String
-  * Default: `"text"`
-  * Description: Select an UI to show the results of each test. 
+  * Default: `null`
+  * Description: Select a textual output format. By default, interactive TUI is run or text if a terminal is absent.
       * `"text"`: simple textual interface.
       * `"json"`: JSON output.
       * `"none"`: no output.
