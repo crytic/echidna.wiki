@@ -23,7 +23,7 @@
 * `shrinkLimit` 
   * Type: Int
   * Default: `5000`
-  * Description: Number of tries to attempt to shrink a failing sequence of transactions.
+  * Description: Number of attempts to shrink a failing sequence of transactions.
 
 * `contractAddr`
   * Type:  Address
@@ -59,7 +59,7 @@
 * `sender`
   * Type: [Address]
   * Default: `["0x10000", "0x20000", "0x30000"]`
-  * Description: List of addresses to (randomly) use during for the transactions sent during testing.
+  * Description: List of addresses to (randomly) use for the transactions sent during testing.
 
 * `psender`
   * Type: Address
@@ -97,14 +97,14 @@
   * Description: Maximum amount of block numbers between transactions.
  
 * `solcArgs`
-  * Type: [String] 
-  * Default: `[]`
-  * Description: Additional arguments to use in `solc` for the compilation of the contract to test. 
+  * Type: String 
+  * Default: `""`
+  * Description: Additional arguments to use in `solc` for compiling the contract to test. 
 
 * `cryticArgs`
   * Type: [String] 
   * Default: `[]`
-  * Description: Additional arguments to use in `crytic-compile` for the compilation of the contract to test. 
+  * Description: Additional arguments to use in `crytic-compile` for compiling the contract to test. 
 
 * `quiet`
   * Type: Bool
