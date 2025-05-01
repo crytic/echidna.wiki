@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This page has been deprecated, please refer to the [list of Echidna configuration options](https://secure-contracts.com/program-analysis/echidna/configuration.html) hosted in Building Secure Contracts for up-to-date documentation.**
+
 ## Parameters in the configuration file
 
 * `testMode`
